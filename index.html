@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./apple-touch-icon.png" type="image/x-icon">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+</head>
+<body>
+    <main>
+        <nav>
+            <h1>Productivity Dashboard</h1>
+            <div class="theme-button">
+                <i class="ri-sun-fill theme"></i>
+            </div>
+        </nav>
+        <section class="allElems">
+            <div class="header">
+                <div class="header1">
+                    <h1>Thursday, 8 January 2026</h1>
+                    <h2>01:36:05 PM</h2>
+                    <h3>Panipat(HR)</h3>
+                </div>
+                <div class="header2">
+                    <h1></h1>
+                    <h2></h2>
+                    <h3 class="humidity"></h3>
+                    <h3 class="wind"></h3>
+                    <h3 class="feels"></h3>
+                </div>
+            </div>
+            <div class="allFeatures">
+            <div class="todo elem" id="0">
+                <img src="https://img.freepik.com/free-photo/abstract-dark-twisted-tunnel-constructed-with-star-shape_1217-2603.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+                <h2>To Do List</h2>
+            </div>
+            <div class="Daily elem" id="1">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTchBR6I-YTJ0Tat4dOElMaSfqRA8AvENeYMQ&s" alt="">
+                <h2>Daily Planner</h2>
+            </div>
+            <div class="moti elem" id="2">
+                <img src="https://i.pinimg.com/236x/4a/f1/36/4af13612d640c83c62d44b30dc4bd8d2.jpg" alt="">
+                <h2>Motivation Quote</h2>
+            </div>
+            <div class="pomo elem" id="3">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/001/225/154/small_2x/black-low-poly-geometric-background.jpg" alt="">
+                <h2>Pomodoro Timer</h2>
+            </div>
+            <!-- <div class="goals elem" id="4">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROhVuQvprvlitIiclv1QiVEy6hYXIiZagj2g&s" alt="">
+                <h2>Daily Goals</h2>
+            </div> -->
+            </div>
+        </section>
+    </main>
+    <section class="fullElem to-do-list-full-page">
+        <h2>Your Personalized Task List</h2>
+        <button class = 'close' id = '0'>Close</button>
+        <div class="to-do-container">
+            <div class="addTask">
+                <form>
+                    <input required type="text" name="" id="" placeholder="Enter Task Title" class="title">
+                    <textarea required name="" id="" placeholder="Enter Details" class="details"></textarea>
+                    <div class="mark-imp">
+                        <input type="checkbox" name="" id="check">
+                        <label for="check">Mark as Important</label>
+                    </div>
+                    <button class = 'btn'>Add Task</button>
+                </form>
+            </div>
+            <div class="allTask">
+        </div>
+    </section>
+    <section class="fullElem daily-planner-full-page">
+        <h2>Plan Your Day to be more Productive</h2>
+        <button class = 'close' id = '1'>Close</button>
+
+        <div class="day-planner">
+        </div>
+    </section>
+    <section class="fullElem motivation-full-page">
+        <h2>Motivation Quote of the Day</h2>
+        <button class = 'close' id = '2'>Close</button>
+
+        <div class="motivation-container">
+            <div class="motivation-wrapper">
+                <div class="motivation-1-outer">
+                    <div class="motivation-1">
+                        <h2>Quote of the day</h2>
+                    </div>
+                    <img src="./icons8-quote-50.png" alt="">
+                </div>
+                <div class="motivation-2">
+                    <h2></h2>
+                </div>
+                <div class="motivation-3">
+                    <h2></h2>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="fullElem pomodoro-full-page">
+        <h1>Study with Me!!</h1>
+        <h2>Work Session</h2>
+        <button class = 'close' id = '3'>Close</button>
+
+        <div class="pomo-timer">
+            <h1>25:00</h1>
+            <button class="pomo-start">Start</button>
+            <button class="pomo-pause">Pause</button>
+            <button class="pomo-reset">Reset</button>
+        </div>
+    </section>
+    <!-- <section class="fullElem daily-goals-full-page">
+        <h2>Daily Goals</h2>
+        <button class = 'close' id = '4'>Close</button>
+    </section> -->
+    <script src="script.js" defer></script>
+</body>
+</html>

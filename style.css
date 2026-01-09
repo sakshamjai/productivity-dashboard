@@ -1,0 +1,501 @@
+:root {
+    --pri: #648DB3;
+    --sec: #B2D8CE;
+    --tri1: #5459AC;
+    --tri2: #52357B;
+    --dark: black;
+    --light: white;
+    --red: red;
+    --beige:beige;
+    --cyan: cyan;
+}
+
+@font-face {
+    font-family: aeonic;
+    font-weight: 200;
+    src: url(./fonnts.com-Aeonik-Regular.ttf);
+}
+
+@font-face {
+    font-family: aeonic;
+    font-weight: 500;
+    src: url(./fonnts.com-Aeonik-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: aeonic;
+    font-weight: 500;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #111;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background-color: var(--pri);
+}
+
+nav {
+    height: 40px;
+    width: 98%;
+    position: fixed;
+    background-color: var(--tri2);
+    padding: 10px 10px;
+    top: 10px;
+    left: 1%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav h1{
+    font-size: 25px;
+    color: var(--sec);
+}
+nav .theme-button{
+    background-color: var(--sec);
+    border-radius: 50%;
+    padding: 2px;
+    cursor: pointer;
+    transition: all ease 0.2s;
+}
+nav .theme-button:active{
+    scale: 0.97;
+}
+nav .theme-button .theme{
+    font-size: 25px;
+    color: var(--tri1);
+    pointer-events: none;
+}
+/* targets that section whose class is allElems */
+section.allElems {
+    height: 100%;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--tri1);
+}
+.header{
+    height: 45%;
+    background-color: var(--sec);
+    border-radius: 10px;
+    margin-top: 50px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url('https://images.unsplash.com/photo-1500740516770-92bd004b996e?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    color: var(--sec);
+}
+.header .header1 h1{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.header .header1 h2{
+    font-size: 50px;
+}
+.header .header1 h3{
+    font-size: 30px;
+    margin-top: 50px;
+}
+.header .header2 h1{
+    font-size: 80px;
+}
+.header .header2 h2{
+    font-size: 40px;
+    margin-top: -15px;
+    margin-bottom: 40px;
+}
+.header .header2 h3{
+    font-size: 20px;
+}
+.allFeatures{
+    height: 45%;
+    width: 100%;
+    background-color: var(--pri);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-radius: 10px;
+    padding: 15px 15px;
+    margin-top: 30px;
+}
+.elem {
+    height: 275px;
+    width: 350px;
+    background-color: lightseagreen;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    color: var(--sec);
+    transition: all ease 0.3s;
+    cursor: pointer;
+    box-shadow: 5px 5px 50px rgba(0, 0, 0, 0.5);
+}
+
+.elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.elem h2 {
+    color: var(--sec);
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+}
+
+.elem:active {
+    scale: 0.97;
+}
+
+section.fullElem {
+    height: 100%;
+    width: 100%;
+    background-color: var(--tri1);
+    color: var(--dark);
+    padding: 40px;
+    display: none;
+    position: absolute;
+}
+
+section.fullElem .close {
+    padding: 15px 20px;
+    background-color: var(--tri2);
+    color: var(--sec);
+    font-size: 25px;
+    border: none;
+    border-radius: 10px;
+    position: fixed;
+    right: 5%;
+    top: 5%;
+    transition: all ease 0.3s;
+}
+
+section.fullElem .close:active {
+    scale: 0.97;
+}
+
+.to-do-list-full-page h2 {
+    font-size: 30px;
+}
+
+.to-do-list-full-page .to-do-container {
+    margin-top: 5%;
+    height: 70%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.to-do-list-full-page .to-do-container .addTask {
+    width: 33%;
+    height: 100%;
+    background-color: var(--pri);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.to-do-list-full-page .to-do-container .allTask {
+    width: 65%;
+    height: 100%;
+    background-color: var(--tri2);
+    border-radius: 15px;
+    padding: 10px;
+    overflow: auto;
+}
+
+.to-do-list-full-page .to-do-container .addTask form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.to-do-list-full-page .to-do-container .addTask form .title {
+    background-color: var(--tri1);
+    padding: 10px 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.to-do-list-full-page .to-do-container .addTask form .details {
+    background-color: var(--tri1);
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    padding: 10px 10px;
+}
+
+.to-do-list-full-page .to-do-container .addTask form .btn {
+    padding: 10px 15px;
+    font-size: 20px;
+    font-weight: 500;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--dark);
+    color: var(--light);
+}
+
+.to-do-list-full-page .to-do-container .addTask form .mark-imp {
+    display: flex;
+    gap: 10px;
+}
+
+.to-do-list-full-page .to-do-container .addTask form #check {
+    scale: 1.5;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task {
+    background-color: var(--sec);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 4px;
+    margin-bottom: 4px;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task h5 {
+    font-size: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task h5 span {
+    padding: 2px 2px;
+    font-size: xx-small;
+    background-color: var(--red);
+    color: var(--light);
+    border-radius: 20px;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task h5 span.true {
+    opacity: 1;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task h5 span.false {
+    opacity: 0;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task .btn {
+    padding: 10px 15px;
+    font-size: 20px;
+    font-weight: 500;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--dark);
+    color: var(--light);
+    transition: all ease 0.3s;
+}
+
+.to-do-list-full-page .to-do-container .allTask .task .btn:active {
+    scale: 0.90;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+
+.daily-planner-full-page h2 {
+    font-size: 30px;
+}
+
+.daily-planner-full-page .day-planner {
+    background-color: var(--tri2);
+    height: 85%;
+    width: 100%;
+    margin-top: 40px;
+    border-radius: 8px;
+    padding: 10px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: auto;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.daily-planner-full-page .day-planner .day-planner-time {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 49%;
+    margin-bottom: 10px;
+}
+
+.day-planner-time p {
+    position: absolute;
+    top: 10%;
+    left: 1%;
+    font-size: 18px;
+}
+
+.day-planner-time input {
+    padding: 30px 45px;
+    width: 100%;
+    background-color: var(--sec);
+    border-radius: 10px;
+    font-size: 30px;
+    border: none;
+    outline: none;
+}
+
+.motivation-container {
+    height: 60%;
+    width: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+}
+
+.motivation-container::after {
+    content: '';
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    position: absolute;
+    scale: 1.15;
+    border-radius: 20px;
+    filter: blur(4px);
+    z-index: 8;
+}
+
+.motivation-wrapper {
+    height: 100%;
+    width: 100%;
+    background-color: var(--tri2);
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.motivation-wrapper img{
+    height: 50px;
+    width: 50px;
+    opacity: 0.8;
+}
+
+.motivation-wrapper .motivation-1-outer{
+    display: flex;
+    gap: 450px;
+}
+.motivation-wrapper .motivation-1{
+    width: fit-content;
+    background-color: var(--tri1);
+    color: var(--dark);
+    border-radius: 20px;
+    padding: 10px 10px;
+}
+.motivation-wrapper .motivation-1 h2{
+    font-size: 25px;
+}
+.motivation-wrapper .motivation-2{
+    height: 150px;
+    width: 500px;
+    background-color: var(--sec);
+    border-radius: 20px;
+    padding: 10px 10px;
+    color: var(--dark);
+}
+.motivation-wrapper .motivation-2 h2{
+    font-size: x-large;
+}
+.motivation-wrapper .motivation-3{
+    color: var(--dark);
+    border-radius: 20px;
+    padding: 10px 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+.motivation-wrapper .motivation-3 h2{
+    width: fit-content;
+    background-color: var(--tri1);
+    font-size: 25px;
+    border-radius: 20px;
+    padding: 10px 10px;
+}
+
+.pomodoro-full-page>h2{
+    width: fit-content;
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--beige);
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+.pomodoro-full-page .pomo-timer{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+.pomodoro-full-page .pomo-timer h1{
+    font-size: 100px;
+}
+.pomodoro-full-page .pomo-start{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 5px 5px;
+    font-size: 25px;
+    background-color: var(--tri2);
+    margin-right: 10px;
+}
+.pomodoro-full-page .pomo-pause{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 5px 5px;
+    font-size: 25px;
+    background-color: var(--tri2);
+    margin-right: 10px;
+}
+.pomodoro-full-page .pomo-reset{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 5px 5px;
+    font-size: 25px;
+    background-color: var(--tri2);
+    margin-right: 10px;
+}
+.pomo-timer button{
+    box-shadow: 5px 5px 0px var(--dark);
+    transition: all ease 0.1s;
+}
+.pomo-timer button:active{
+    scale: 0.97;
+    box-shadow: 0px 0px 0px;
+}
+
+/* There is a website named auto prefixer which updated the css code for the support of older browsers */
